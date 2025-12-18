@@ -1,0 +1,1 @@
+{"version":3,"file":"IDomainEventHookFactory.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/domain-events/interfaces/IDomainEventHookFactory.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,eAAe,EAAE,MAAM,oBAAoB,CAAC;AACrD,OAAO,EAAE,mBAAmB,EAAE,MAAM,uBAAuB,CAAC;AAE5D,MAAM,WAAW,uBAAuB;IACtC,eAAe,CAAC,IAAI,EAAE,eAAe,GAAG,mBAAmB,CAAC;CAC7D"}

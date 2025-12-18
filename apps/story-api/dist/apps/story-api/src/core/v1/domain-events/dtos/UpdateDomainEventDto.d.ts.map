@@ -1,0 +1,1 @@
+{"version":3,"file":"UpdateDomainEventDto.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/domain-events/dtos/UpdateDomainEventDto.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,oBAAoB;IACnC,cAAc,CAAC,EAAE,OAAO,CAAC;IACzB,gBAAgB,CAAC,EAAE,IAAI,CAAC;IACxB,cAAc,CAAC,EAAE,OAAO,CAAC;IACzB,KAAK,CAAC,EAAE,MAAM,CAAC;CAChB"}

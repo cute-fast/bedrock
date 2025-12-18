@@ -1,0 +1,1 @@
+{"version":3,"file":"IFramelightService.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/framelight/services/IFramelightService.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,kBAAkB,EAAE,MAAM,SAAS,CAAC;AAE7C,MAAM,WAAW,kBAAkB;IACjC,eAAe,CACb,IAAI,EAAE,kBAAkB,EACxB,MAAM,EAAE,MAAM,GACb,OAAO,CAAC,MAAM,GAAG,IAAI,CAAC,CAAC;CAC3B"}

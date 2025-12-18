@@ -1,0 +1,162 @@
+{
+  "name": "@nrcs-monorepo/story-api",
+  "version": "1.0.1",
+  "private": true,
+  "nx": {
+    "targets": {
+      "build": {
+        "executor": "@nx/esbuild:esbuild",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "defaultConfiguration": "production",
+        "options": {
+          "platform": "node",
+          "outputPath": "apps/story-api/dist",
+          "format": [
+            "cjs"
+          ],
+          "bundle": true,
+          "main": "apps/story-api/src/index.ts",
+          "tsConfig": "apps/story-api/tsconfig.app.json",
+          "esbuildOptions": {
+            "sourcemap": true,
+            "outExtension": {
+              ".js": ".js"
+            }
+          }
+        },
+        "configurations": {
+          "development": {},
+          "production": {
+            "generateLockfile": true,
+            "esbuildOptions": {
+              "sourcemap": false,
+              "outExtension": {
+                ".js": ".js"
+              }
+            }
+          }
+        }
+      },
+      "prune-lockfile": {
+        "dependsOn": [
+          "build"
+        ],
+        "cache": true,
+        "executor": "@nx/js:prune-lockfile",
+        "outputs": [
+          "{workspaceRoot}/apps/story-api/dist/package.json",
+          "{workspaceRoot}/apps/story-api/dist/pnpm-lock.yaml"
+        ],
+        "options": {
+          "buildTarget": "build"
+        }
+      },
+      "copy-workspace-modules": {
+        "dependsOn": [
+          "build"
+        ],
+        "cache": true,
+        "outputs": [
+          "{workspaceRoot}/apps/story-api/dist/workspace_modules"
+        ],
+        "executor": "@nx/js:copy-workspace-modules",
+        "options": {
+          "buildTarget": "build"
+        }
+      },
+      "prune": {
+        "dependsOn": [
+          "prune-lockfile",
+          "copy-workspace-modules"
+        ],
+        "executor": "nx:noop"
+      },
+      "serve": {
+        "continuous": true,
+        "executor": "@nx/js:node",
+        "defaultConfiguration": "development",
+        "dependsOn": [
+          "build"
+        ],
+        "options": {
+          "buildTarget": "@nrcs-monorepo/story-api:build",
+          "runBuildTargetDependencies": false
+        },
+        "configurations": {
+          "development": {
+            "buildTarget": "@nrcs-monorepo/story-api:build:development"
+          },
+          "production": {
+            "buildTarget": "@nrcs-monorepo/story-api:build:production"
+          }
+        }
+      },
+      "test": {
+        "options": {
+          "passWithNoTests": true
+        }
+      },
+      "docker:build": {
+        "dependsOn": [
+          "build",
+          "prune"
+        ]
+      }
+    }
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.948.0",
+    "@aws-sdk/client-s3": "3.876.0",
+    "@aws-sdk/s3-request-presigner": "^3.906.0",
+    "@casl/ability": "^6.7.3",
+    "@mos-connection/connector": "^4.3.1",
+    "@nrcs-monorepo/ai-service": "workspace:*",
+    "@nrcs-monorepo/ampp": "workspace:*",
+    "@nrcs-monorepo/audit": "workspace:*",
+    "@nrcs-monorepo/auth": "workspace:*",
+    "@nrcs-monorepo/cloud-services": "workspace:*",
+    "@nrcs-monorepo/comments": "workspace:*",
+    "@nrcs-monorepo/database-models": "workspace:*",
+    "@nrcs-monorepo/http-errors": "workspace:*",
+    "@nrcs-monorepo/logger": "workspace:*",
+    "@nrcs-monorepo/messaging": "workspace:*",
+    "@nrcs-monorepo/mos-server": "workspace:*",
+    "@nrcs-monorepo/pagination": "workspace:*",
+    "@nrcs-monorepo/users": "workspace:*",
+    "@nrcs-monorepo/teams": "workspace:*",
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.13",
+    "deep-object-diff": "^1.1.9",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "googleapis": "^155.0.0",
+    "http-status-codes": "^2.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.2.0",
+    "jwt-decode": "^4.0.0",
+    "link-preview-js": "^3.1.0",
+    "mongoose": "^8.13.1",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "swagger-ui-express": "^5.0.1",
+    "tsc-alias": "^1.8.16",
+    "tsconfig-paths": "^4.2.0",
+    "tslib": "2.8.1",
+    "winston": "^3.17.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.1",
+    "@types/jsonwebtoken": "^9.0.9",
+    "@types/multer": "^2.0.0",
+    "@types/supertest": "^6.0.3",
+    "@types/swagger-ui-express": "^4.1.8",
+    "supertest": "^7.1.0"
+  }
+}

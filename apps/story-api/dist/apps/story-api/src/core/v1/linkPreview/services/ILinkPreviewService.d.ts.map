@@ -1,0 +1,1 @@
+{"version":3,"file":"ILinkPreviewService.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/linkPreview/services/ILinkPreviewService.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,sBAAsB,EAAE,MAAM,gCAAgC,CAAC;AAExE,MAAM,WAAW,mBAAmB;IAClC,cAAc,CAAC,GAAG,EAAE,MAAM,GAAG,OAAO,CAAC,sBAAsB,CAAC,CAAC;CAC9D"}

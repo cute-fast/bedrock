@@ -1,0 +1,1 @@
+{"version":3,"file":"GetDistributionBundlesDto.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/distributionBundles/dtos/GetDistributionBundlesDto.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,CAAC,EAAE,MAAM,KAAK,CAAC;AAExB,eAAO,MAAM,4BAA4B;;;;;;EAEvC,CAAC;AAEH,MAAM,MAAM,yBAAyB,GAAG,CAAC,CAAC,KAAK,CAC7C,OAAO,4BAA4B,CACpC,CAAC"}

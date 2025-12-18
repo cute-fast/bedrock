@@ -1,0 +1,1 @@
+{"version":3,"file":"LLMInterface.d.ts","sourceRoot":"","sources":["../../src/interfaces/LLMInterface.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,iBAAiB,EAAE,kBAAkB,EAAE,MAAM,mBAAmB,CAAC;AAE1E,MAAM,WAAW,WAAW;IAC1B,OAAO,CAAC,OAAO,EAAE,iBAAiB,GAAG,OAAO,CAAC,kBAAkB,CAAC,CAAC;CAClE"}

@@ -1,0 +1,70 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "types": ["node", "express", "jest"],
+    "rootDir": "src",
+    "tsBuildInfoFile": "dist/tsconfig.app.tsbuildinfo",
+    "baseUrl": ".",
+    "paths": {
+      "@nrcs-story-api/*": ["src/*"],
+      "~/*": ["src/*"]
+    }
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": [
+    "out-tsc",
+    "dist",
+    "jest.config.ts",
+    "src/**/*.spec.ts",
+    "src/**/*.test.ts",
+    "eslint.config.js",
+    "eslint.config.cjs",
+    "eslint.config.mjs"
+  ],
+  "files": ["src/types/express.d.ts"],
+  "references": [
+    {
+      "path": "../../libs/teams/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/users/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/pagination/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/mos-server/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/messaging/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/logger/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/http-errors/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/database-models/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/comments/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/cloud-services/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/auth/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/audit/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/ampp/tsconfig.lib.json"
+    },
+    {
+      "path": "../../libs/ai-service/tsconfig.lib.json"
+    }
+  ]
+}

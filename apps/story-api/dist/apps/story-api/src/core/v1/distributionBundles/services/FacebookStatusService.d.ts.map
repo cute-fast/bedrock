@@ -1,0 +1,1 @@
+{"version":3,"file":"FacebookStatusService.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/distributionBundles/services/FacebookStatusService.ts"],"names":[],"mappings":"AAEA,OAAO,EACL,2BAA2B,EAE5B,MAAM,2BAA2B,CAAC;AAEnC,qBAAa,qBAAqB;IAC1B,cAAc,CAClB,OAAO,EAAE,MAAM,EACf,WAAW,EAAE,MAAM,GAClB,OAAO,CAAC,2BAA2B,CAAC;CAkExC"}

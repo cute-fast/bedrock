@@ -1,0 +1,55 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "../../libs/pagination"
+    },
+    {
+      "path": "../../libs/mos-server"
+    },
+    {
+      "path": "../../libs/messaging"
+    },
+    {
+      "path": "../../libs/logger"
+    },
+    {
+      "path": "../../libs/http-errors"
+    },
+    {
+      "path": "../../libs/database-models"
+    },
+    {
+      "path": "../../libs/comments"
+    },
+    {
+      "path": "../../libs/cloud-services"
+    },
+    {
+      "path": "../../libs/auth"
+    },
+    {
+      "path": "../../libs/audit"
+    },
+    {
+      "path": "../../libs/ampp"
+    },
+    {
+      "path": "../../libs/ai-service"
+    },
+    {
+      "path": "../../libs/users"
+    },
+    {
+      "path": "../../libs/teams"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.spec.json"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"GetBroadcastBundlesDto.d.ts","sourceRoot":"","sources":["../../../../../../../../src/core/v1/broadcastBundles/dtos/GetBroadcastBundlesDto.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,CAAC,EAAE,MAAM,KAAK,CAAC;AAExB,eAAO,MAAM,yBAAyB;;;;;;EAEpC,CAAC;AAEH,MAAM,MAAM,sBAAsB,GAAG,CAAC,CAAC,KAAK,CAAC,OAAO,yBAAyB,CAAC,CAAC"}
